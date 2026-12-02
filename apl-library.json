@@ -1,0 +1,18 @@
+{
+  "name": "pydicom",
+  "version": "1.0.0",
+  "title": "مكتبة pydicom للغة APL",
+  "description": "ملفات DICOM. كلمات عربية للغة APL تلف حزمة pydicom.",
+  "entry": "pydicom_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pydicom"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pydicom"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pydicom"
+}
